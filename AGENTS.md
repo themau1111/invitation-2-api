@@ -2,11 +2,13 @@
 
 ## Scope
 
-This is the empty backend/API repository for the second wedding invitation. Its contracts must be designed with `../invitation-2`; do not add endpoints or database access until their data ownership, authorization, and abuse controls are defined.
+This is the deployed Vercel API for the second wedding invitation: token- and code-based RSVP, guest administration, CSV export, and seating. Its contracts are shared with the frontend in `../invitation-2`, which also owns the Supabase migrations; do not add endpoints or database access until their data ownership, authorization, and abuse controls are defined.
 
 ## Read on demand
 
 - `docs/project-overview.md`: repository scope and boundaries.
+- `docs/architecture.md`: service boundary and ownership.
+- `docs/progress.md`: durable decisions, deployments, and pending work.
 - `docs/plan.md`: implementation order and acceptance conditions.
 - `docs/api.md`: API conventions, validation, and operations.
 - `docs/supabase.md`: only for database work.
